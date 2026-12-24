@@ -50,6 +50,6 @@ python -m http.server 8000 -d build/web    # open http://localhost:8000 (not fil
 - `docs/`: conventions, art style, architecture, session log. `references/design/`: design documents and master plan.
 - `website/`: the project's showcase site. Credits and licences: `CREDITS.md`.
 
-## License
+## Credits
 
-The project's own code and assets are under the [MIT License](LICENSE). Third-party work keeps its own license and is not covered: the Willosuna audio in `assets/audio/`, lumoize's Christmas scene (CC BY 4.0), the fonts (SIL OFL 1.1) and `addons/godot_mcp/` (MIT, shin2344234). Details: [CREDITS.md](CREDITS.md).
+Third-party work keeps its own license: the Willosuna audio in `assets/audio/`, lumoize's Christmas scene (CC BY 4.0), the fonts (SIL OFL 1.1) and `addons/godot_mcp/` (MIT, shin2344234). Details: [CREDITS.md](CREDITS.md).
